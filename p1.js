@@ -7,3 +7,5 @@ function totalFine(fare) {
   const total = fare + charge + serviceCharge;
   return total;
 }
+
+//console.log(totalFine(200));
